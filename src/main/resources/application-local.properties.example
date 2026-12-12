@@ -1,0 +1,3 @@
+spring.datasource.username=root
+spring.datasource.password=YOUR_MYSQL_PASSWORD
+jwt.secret=PUT_A_LONG_RANDOM_STRING_HERE_AT_LEAST_64_CHARACTERS
